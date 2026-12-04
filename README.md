@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%203%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20134%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2013%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20144%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 3 PRs merged · `+889` / `-802` lines · **Last 12 months:** 134 PRs merged
+**December 2026:** 13 PRs merged · `+1,788` / `-963` lines · **Last 12 months:** 144 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 01&nbsp;Dec&nbsp;2026 · 28 files · `+644` / `-710`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
-  <tr><td rowspan="3" align="center"><b>01&nbsp;Dec&nbsp;2026</b></td><td>feat(delivery): require odometer, remarks and Google review photo; sh…</td><td>feat(delivery): add Service, Odometer and review photo to Delivery hi…</td><td>🔒 Private repo</td><td><code>+61</code>&nbsp;<code>-10</code></td></tr>
-  <tr><td>feat(warranty): match client warranty receipt format (DSWT numbering, items table, T&amp;C, p…</td><td>feat(warranty): match client warranty receipt format (DSWT numbering,…</td><td>🔒 Private repo</td><td><code>+184</code>&nbsp;<code>-82</code></td></tr>
-  <tr><td>feat: add Warranty stage and website warranty check; remove Video Shoot stage</td><td>Remove Video Shoot stage/page; Delivery now goes to One Week Check-Up (PPF) or Completed</td><td>🔒 Private repo</td><td><code>+644</code>&nbsp;<code>-710</code></td></tr>
-  <tr><td rowspan="6" align="center"><b>27&nbsp;Nov&nbsp;2026</b></td><td>Leave/OT: opening balance in Normal Leave and HOD-mapped approvals</td><td>Add scripts: leave balance as Normal Leave, assign HOD 1001, login ch…</td><td>🔒 Private repo</td><td><code>+124</code>&nbsp;<code>-17</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/53">Leave/OT: NL opening-consumed-balance view and department-mapped requests</a></td><td>Leave Record shows Normal Leave as Opening | Used | Balance, with an NL card in the employee popup.</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+33</code>&nbsp;<code>-7</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/52">Adjustment payroll: carry edited cells into the next month</a></td><td>When a new month&#x27;s adjustment row is created from payroll, keep the cells edited in last month&#x27;s adjustment (basic/allowance rate, UAN/IP,…</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+25</code>&nbsp;<code>-5</code></td></tr>
-  <tr><td>Add scripts to enter Nov 2026 Excel rates into adjustment payroll</td><td>Canteen: limit one QR to 4 scans per day; Add script to enter Leave Data 2026 balances into employee_leave_bala…</td><td>🔒 Private repo</td><td><code>+175</code>&nbsp;<code>-0</code></td></tr>
-  <tr><td>Apply Nov 2026 allowance revision for Power/Oil/Global/Ethanol/Cold e…</td><td>Add one-off scratch scripts for Oct 2026 employee/UAN/IP sync</td><td>🔒 Private repo</td><td><code>+649</code>&nbsp;<code>-0</code></td></tr>
-  <tr><td>feat(work-completion): exclude On Hold time from TAT and delay</td><td>Track hold periods per work item; worked time excludes hold and the fixed deadline moves out by the working time spent on hold. Employee pe…</td><td>🔒 Private repo</td><td><code>+110</code>&nbsp;<code>-16</code></td></tr>
-  <tr><td rowspan="1" align="center"><b>25&nbsp;Nov&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/hr_frontend/pull/51">Add employee code search to leave forms; Admin-only employee picker</a></td><td>Leave Management new-request form now uses the searchable picker (name or code) instead of a name dropdown, Leave Request picker searches b…</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+14</code>&nbsp;<code>-18</code></td></tr>
+  <tr><td rowspan="10" align="center"><b>03&nbsp;Dec&nbsp;2026</b></td><td>feat(staff): admin-only Edit button to edit employee details in Staff…</td><td>feat(warranty): flat company address on receipt; move issued warranti…</td><td>🔒 Private repo</td><td><code>+72</code>&nbsp;<code>-33</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/30">fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</a></td><td>fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1</code>&nbsp;<code>-0</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/29">feat: store out history slip/indent links + short firm name; Status of PO sorted by lates…</a></td><td>feat: store out history slip/indent links + short firm name; Status o…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+35</code>&nbsp;<code>-6</code></td></tr>
+  <tr><td>feat: approved POs go to Status of PO (latest approved first); Multi-Party indents reach…</td><td>feat: approved POs go to Status of PO (latest approved first); Multi-…</td><td>🔒 Private repo</td><td><code>+17</code>&nbsp;<code>-5</code></td></tr>
+  <tr><td>fix: never store request-host URLs; add authenticated PO PDF URL endpoint</td><td>Uploads built file links from req.protocol/req.get(&#x27;host&#x27;). When the app ran locally, links like http://localhost:5005/api/files/... were s…</td><td>🔒 Private repo</td><td><code>+41</code>&nbsp;<code>-16</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/28">fix: show only the latest PO revision in PO Master; fix PO PDF button auth</a></td><td>PO Master: row expansion no longer lists older revisions (e.g. 551 under 551-1). Only the latest revision&#x27;s items are shown; older revision…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+21</code>&nbsp;<code>-19</code></td></tr>
+  <tr><td>feat(warranty): custom warranty + per-service warranty controlled from Masters</td><td>Warranty page: &quot;+ Custom Warranty&quot; button issues the same warranty receipt without a job card (creates a closed job record; customer/vehicl…</td><td>🔒 Private repo</td><td><code>+328</code>&nbsp;<code>-51</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/27">fix: revised PO keeps real indent_id per line; make receive dialog scroll/fit on desktop</a></td><td>CreatePO revise mode now carries indent_id and keeps original line order, so revisions no longer collapse every item onto the first sub-ite…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+13</code>&nbsp;<code>-7</code></td></tr>
+  <tr><td>feat(invoices): allow Admin to edit any bill from the Invoices page</td><td>Move the &quot;Edit&quot; action from Billing to Invoices, and make it available on every non-cancelled bill (table row, mobile card and the invoice…</td><td>🔒 Private repo</td><td><code>+25</code>&nbsp;<code>-7</code></td></tr>
+  <tr><td>style(erp): mobile-friendly filters, tabs and toolbars (CSS only)</td><td>fix(followup): stop Service(s) badges overlapping Lead Source in mobi…; fix(settings): stop mobile user cards overflowing… (+2 more commits)</td><td>🔒 Private repo</td><td><code>+346</code>&nbsp;<code>-17</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
