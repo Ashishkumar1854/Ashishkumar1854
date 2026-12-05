@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2013%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20144%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2016%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20147%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 13 PRs merged · `+1,788` / `-963` lines · **Last 12 months:** 144 PRs merged
+**December 2026:** 16 PRs merged · `+2,343` / `-1,127` lines · **Last 12 months:** 147 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 01&nbsp;Dec&nbsp;2026 · 28 files · `+644` / `-710`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
-  <tr><td rowspan="10" align="center"><b>03&nbsp;Dec&nbsp;2026</b></td><td>feat(staff): admin-only Edit button to edit employee details in Staff…</td><td>feat(warranty): flat company address on receipt; move issued warranti…</td><td>🔒 Private repo</td><td><code>+72</code>&nbsp;<code>-33</code></td></tr>
+  <tr><td rowspan="3" align="center"><b>04&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/32">feat: item ledger IN/OUT view, vendor date filter, PO delete, vendor …</a></td><td>feat: optional material photo upload on Store Out approval</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+356</code>&nbsp;<code>-73</code></td></tr>
+  <tr><td>feat: PO delete, vendor update edit, firm on received ledger rows</td><td>feat: store optional material photo on store out approval</td><td>🔒 Private repo</td><td><code>+75</code>&nbsp;<code>-1</code></td></tr>
+  <tr><td>feat: DS favicon, Custom Warranty button beside tabs, mobile bottom Menu, optional email/…</td><td>feat: DS favicon, Custom Warranty button beside tabs, mobile bottom M…</td><td>🔒 Private repo</td><td><code>+124</code>&nbsp;<code>-90</code></td></tr>
+  <tr><td rowspan="7" align="center"><b>03&nbsp;Dec&nbsp;2026</b></td><td>feat(staff): admin-only Edit button to edit employee details in Staff…</td><td>feat(warranty): flat company address on receipt; move issued warranti…</td><td>🔒 Private repo</td><td><code>+72</code>&nbsp;<code>-33</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/30">fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</a></td><td>fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1</code>&nbsp;<code>-0</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/29">feat: store out history slip/indent links + short firm name; Status of PO sorted by lates…</a></td><td>feat: store out history slip/indent links + short firm name; Status o…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+35</code>&nbsp;<code>-6</code></td></tr>
   <tr><td>feat: approved POs go to Status of PO (latest approved first); Multi-Party indents reach…</td><td>feat: approved POs go to Status of PO (latest approved first); Multi-…</td><td>🔒 Private repo</td><td><code>+17</code>&nbsp;<code>-5</code></td></tr>
   <tr><td>fix: never store request-host URLs; add authenticated PO PDF URL endpoint</td><td>Uploads built file links from req.protocol/req.get(&#x27;host&#x27;). When the app ran locally, links like http://localhost:5005/api/files/... were s…</td><td>🔒 Private repo</td><td><code>+41</code>&nbsp;<code>-16</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/28">fix: show only the latest PO revision in PO Master; fix PO PDF button auth</a></td><td>PO Master: row expansion no longer lists older revisions (e.g. 551 under 551-1). Only the latest revision&#x27;s items are shown; older revision…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+21</code>&nbsp;<code>-19</code></td></tr>
   <tr><td>feat(warranty): custom warranty + per-service warranty controlled from Masters</td><td>Warranty page: &quot;+ Custom Warranty&quot; button issues the same warranty receipt without a job card (creates a closed job record; customer/vehicl…</td><td>🔒 Private repo</td><td><code>+328</code>&nbsp;<code>-51</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/27">fix: revised PO keeps real indent_id per line; make receive dialog scroll/fit on desktop</a></td><td>CreatePO revise mode now carries indent_id and keeps original line order, so revisions no longer collapse every item onto the first sub-ite…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+13</code>&nbsp;<code>-7</code></td></tr>
-  <tr><td>feat(invoices): allow Admin to edit any bill from the Invoices page</td><td>Move the &quot;Edit&quot; action from Billing to Invoices, and make it available on every non-cancelled bill (table row, mobile card and the invoice…</td><td>🔒 Private repo</td><td><code>+25</code>&nbsp;<code>-7</code></td></tr>
-  <tr><td>style(erp): mobile-friendly filters, tabs and toolbars (CSS only)</td><td>fix(followup): stop Service(s) badges overlapping Lead Source in mobi…; fix(settings): stop mobile user cards overflowing… (+2 more commits)</td><td>🔒 Private repo</td><td><code>+346</code>&nbsp;<code>-17</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
