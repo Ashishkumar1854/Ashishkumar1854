@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2020%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20151%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2021%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20151%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 20 PRs merged · `+2,869` / `-1,195` lines · **Last 12 months:** 151 PRs merged
+**December 2026:** 21 PRs merged · `+2,910` / `-1,241` lines · **Last 12 months:** 151 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 01&nbsp;Dec&nbsp;2026 · 28 files · `+644` / `-710`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
-  <tr><td rowspan="1" align="center"><b>08&nbsp;Dec&nbsp;2026</b></td><td>fix(attendance): add full employee reports and status editing</td><td>fix(attendance): add full employee reports and status editing</td><td>🔒 Private repo</td><td><code>+188</code>&nbsp;<code>-54</code></td></tr>
+  <tr><td rowspan="2" align="center"><b>08&nbsp;Dec&nbsp;2026</b></td><td>update some name</td><td>update some name</td><td>🔒 Private repo</td><td><code>+41</code>&nbsp;<code>-46</code></td></tr>
+  <tr><td>fix(attendance): add full employee reports and status editing</td><td>fix(attendance): add full employee reports and status editing</td><td>🔒 Private repo</td><td><code>+188</code>&nbsp;<code>-54</code></td></tr>
   <tr><td rowspan="1" align="center"><b>07&nbsp;Dec&nbsp;2026</b></td><td>feat(attendance, advances): add reports and request dates</td><td>feat(attendance, advances): add reports and request dates</td><td>🔒 Private repo</td><td><code>+161</code>&nbsp;<code>-3</code></td></tr>
   <tr><td rowspan="2" align="center"><b>05&nbsp;Dec&nbsp;2026</b></td><td>feat(brand): use the transparent Detailing Street logo as the tab/fav…</td><td>change icons of url</td><td>🔒 Private repo</td><td><code>+145</code>&nbsp;<code>-0</code></td></tr>
   <tr><td>fix(attendance): honour assigned-staff access for any role and stop save from wiping othe…</td><td>isManagerOrPc() now also returns true for any non-admin user (e.g. Sales Executive) that Admin has given employees to in Settings -&gt; Users…</td><td>🔒 Private repo</td><td><code>+32</code>&nbsp;<code>-11</code></td></tr>
   <tr><td rowspan="3" align="center"><b>04&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/32">feat: item ledger IN/OUT view, vendor date filter, PO delete, vendor …</a></td><td>feat: optional material photo upload on Store Out approval</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+356</code>&nbsp;<code>-73</code></td></tr>
   <tr><td>feat: PO delete, vendor update edit, firm on received ledger rows</td><td>feat: store optional material photo on store out approval</td><td>🔒 Private repo</td><td><code>+75</code>&nbsp;<code>-1</code></td></tr>
   <tr><td>feat: DS favicon, Custom Warranty button beside tabs, mobile bottom Menu, optional email/…</td><td>feat: DS favicon, Custom Warranty button beside tabs, mobile bottom M…</td><td>🔒 Private repo</td><td><code>+124</code>&nbsp;<code>-90</code></td></tr>
-  <tr><td rowspan="3" align="center"><b>03&nbsp;Dec&nbsp;2026</b></td><td>feat(staff): admin-only Edit button to edit employee details in Staff…</td><td>feat(warranty): flat company address on receipt; move issued warranti…</td><td>🔒 Private repo</td><td><code>+72</code>&nbsp;<code>-33</code></td></tr>
+  <tr><td rowspan="2" align="center"><b>03&nbsp;Dec&nbsp;2026</b></td><td>feat(staff): admin-only Edit button to edit employee details in Staff…</td><td>feat(warranty): flat company address on receipt; move issued warranti…</td><td>🔒 Private repo</td><td><code>+72</code>&nbsp;<code>-33</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/30">fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</a></td><td>fix: add approvedAt to PendingPO type (fixes Vercel build TS2339)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1</code>&nbsp;<code>-0</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/29">feat: store out history slip/indent links + short firm name; Status of PO sorted by lates…</a></td><td>feat: store out history slip/indent links + short firm name; Status o…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+35</code>&nbsp;<code>-6</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
