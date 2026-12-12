@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2029%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20159%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2032%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20162%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 29 PRs merged · `+7,821` / `-2,612` lines · **Last 12 months:** 159 PRs merged
+**December 2026:** 32 PRs merged · `+9,596` / `-3,771` lines · **Last 12 months:** 162 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 10&nbsp;Dec&nbsp;2026 · 40 files · `+3,120` / `-189`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="3" align="center"><b>12&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/38">feat(receive): allow receiving extra qty over PO with a mandatory rea…</a></td><td>build: rebuild dist</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+101</code>&nbsp;<code>-94</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/37">feat(receive): add Material Check tab to Receive Items</a></td><td>fix(indent): let every user pick the actual indenter; feat(master): Location master and product location display (+2 more commits)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,458</code>&nbsp;<code>-1,033</code></td></tr>
+  <tr><td>feat(received): add material check fields and endpoint</td><td>fix(indent): save the selected indenter and show Status of PO updates…; feat(master): add Location master and product location</td><td>🔒 Private repo</td><td><code>+216</code>&nbsp;<code>-32</code></td></tr>
   <tr><td rowspan="3" align="center"><b>11&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/35">Fix view-only guard blocking search/date filters and per-page access handling</a></td><td>Allow search and standalone date filter inputs for view-only users</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,005</code>&nbsp;<code>-906</code></td></tr>
   <tr><td>Make per-page modify access override legacy global VIEW flag</td><td>Skip the global modifyAccess write block when the user has a per-page pageModifyAccess config, so pages granted EDIT are not rejected with…</td><td>🔒 Private repo</td><td><code>+7</code>&nbsp;<code>-1</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/71">Show all dates in DD/MM/YYYY format via shared dateFormat helper</a></td><td>Show all dates in DD/MM/YYYY format via shared dateFormat helper</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+171</code>&nbsp;<code>-95</code></td></tr>
-  <tr><td rowspan="5" align="center"><b>10&nbsp;Dec&nbsp;2026</b></td><td>fix(quotation): keep custom quotation in customer history instead of …</td><td>feat(inventory): reorder alerts filter with shortage view from the in…; feat(payroll): edit payroll before submit; month filter on incentiv…</td><td>🔒 Private repo</td><td><code>+269</code>&nbsp;<code>-47</code></td></tr>
+  <tr><td rowspan="4" align="center"><b>10&nbsp;Dec&nbsp;2026</b></td><td>fix(quotation): keep custom quotation in customer history instead of …</td><td>feat(inventory): reorder alerts filter with shortage view from the in…; feat(payroll): edit payroll before submit; month filter on incentiv…</td><td>🔒 Private repo</td><td><code>+269</code>&nbsp;<code>-47</code></td></tr>
   <tr><td>feat(accessory): add serial_no to accessory issue items</td><td>New nullable serialNo column on accessory_issue_items (migration 20261210000000) and accept it in createAccessoryIssue so issued materials…</td><td>🔒 Private repo</td><td><code>+4</code>&nbsp;<code>-0</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/34">feat(create-po): allow changing vendor when revising a rejected PO</a></td><td>feat(accessory): serial/asset tag, search and department view in empl…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+94</code>&nbsp;<code>-13</code></td></tr>
   <tr><td>feat(assistant): premium AI launcher and chat design for public site and ERP</td><td>Public: rotating-gradient orb launcher (Need help?), glass chat panel with welcome cards, avatar bubbles, gradient user bubbles, pill input</td><td>🔒 Private repo</td><td><code>+241</code>&nbsp;<code>-120</code></td></tr>
-  <tr><td>feat(assistant): add website + ERP AI assistant with Miscellaneous inbox</td><td>Public website assistant (&quot;Ask us&quot;) and an Admin-only ERP assistant that answer from real data through typed, read-only tools. Numbers come…</td><td>🔒 Private repo</td><td><code>+3,120</code>&nbsp;<code>-189</code></td></tr>
-  <tr><td rowspan="2" align="center"><b>08&nbsp;Dec&nbsp;2026</b></td><td>update some name</td><td>update some name</td><td>🔒 Private repo</td><td><code>+41</code>&nbsp;<code>-46</code></td></tr>
-  <tr><td>fix(attendance): add full employee reports and status editing</td><td>fix(attendance): add full employee reports and status editing</td><td>🔒 Private repo</td><td><code>+188</code>&nbsp;<code>-54</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
