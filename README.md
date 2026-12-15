@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2035%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20165%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2039%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20169%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 35 PRs merged · `+11,149` / `-3,857` lines · **Last 12 months:** 165 PRs merged
+**December 2026:** 39 PRs merged · `+12,331` / `-4,169` lines · **Last 12 months:** 169 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 10&nbsp;Dec&nbsp;2026 · 40 files · `+3,120` / `-189`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="4" align="center"><b>15&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/41">fix(master-data): show the real error when updating inventory/vendor fails</a></td><td>The edit dialog always showed a generic &quot;Failed to update&quot;; surface the backend message (e.g. &quot;Access denied for this firm&quot;) instead.</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+2</code>&nbsp;<code>-2</code></td></tr>
+  <tr><td>fix(inventory): allow editing items with no firm assigned</td><td>Items with firm = null are listed for every user, but update/stock-in/history ran assertCanAccessFirmId(user, null). Number(null) is 0, whi…</td><td>🔒 Private repo</td><td><code>+5</code>&nbsp;<code>-2</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/40">feat(receive): smart search everywhere, quick-access dashboard cards and reworked receive…</a></td><td>add lib/smartSearch (order independent, unit aware, typo tolerant, ranked) and use it in DataTable, searchable selects, combobox and all ma…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+994</code>&nbsp;<code>-248</code></td></tr>
+  <tr><td>feat(receive): smart search, editable received rate and purchase verification</td><td>add utils/smartSearch: word/unit/synonym aware search filter, order independent (&quot;80 mm pipe&quot; == &quot;pipe 80 mm&quot;); use it in Indent, ApprovedI…</td><td>🔒 Private repo</td><td><code>+181</code>&nbsp;<code>-60</code></td></tr>
   <tr><td rowspan="3" align="center"><b>14&nbsp;Dec&nbsp;2026</b></td><td>feat(payroll): leave bonus, weekly paid-leave rule, quotation PDF dow…</td><td>feat(permissions): per-user Add New Item and Add New Employee access …; feat(notifications): installable app with phone push notifications…</td><td>🔒 Private repo</td><td><code>+878</code>&nbsp;<code>-82</code></td></tr>
   <tr><td>feat(repair): add repair order API, model and migration</td><td>Add RepairOrder Prisma model with migration, RepairController, API routes and inventory controller hooks for repair out and tracking.</td><td>🔒 Private repo</td><td><code>+186</code>&nbsp;<code>-0</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/39">fix(receive): make Material Check table scrollable with pinned Save c…</a></td><td>feat(repair): add repair out and repair tracking screens</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+489</code>&nbsp;<code>-4</code></td></tr>
   <tr><td rowspan="3" align="center"><b>12&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/38">feat(receive): allow receiving extra qty over PO with a mandatory rea…</a></td><td>build: rebuild dist</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+101</code>&nbsp;<code>-94</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/37">feat(receive): add Material Check tab to Receive Items</a></td><td>fix(indent): let every user pick the actual indenter; feat(master): Location master and product location display (+2 more commits)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,458</code>&nbsp;<code>-1,033</code></td></tr>
   <tr><td>feat(received): add material check fields and endpoint</td><td>fix(indent): save the selected indenter and show Status of PO updates…; feat(master): add Location master and product location</td><td>🔒 Private repo</td><td><code>+216</code>&nbsp;<code>-32</code></td></tr>
-  <tr><td rowspan="3" align="center"><b>11&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/35">Fix view-only guard blocking search/date filters and per-page access handling</a></td><td>Allow search and standalone date filter inputs for view-only users</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,005</code>&nbsp;<code>-906</code></td></tr>
-  <tr><td>Make per-page modify access override legacy global VIEW flag</td><td>Skip the global modifyAccess write block when the user has a per-page pageModifyAccess config, so pages granted EDIT are not rejected with…</td><td>🔒 Private repo</td><td><code>+7</code>&nbsp;<code>-1</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/71">Show all dates in DD/MM/YYYY format via shared dateFormat helper</a></td><td>Show all dates in DD/MM/YYYY format via shared dateFormat helper</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+171</code>&nbsp;<code>-95</code></td></tr>
-  <tr><td rowspan="1" align="center"><b>10&nbsp;Dec&nbsp;2026</b></td><td>fix(quotation): keep custom quotation in customer history instead of …</td><td>feat(inventory): reorder alerts filter with shortage view from the in…; feat(payroll): edit payroll before submit; month filter on incentiv…</td><td>🔒 Private repo</td><td><code>+269</code>&nbsp;<code>-47</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
