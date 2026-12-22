@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2045%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20175%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2047%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20177%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 45 PRs merged · `+16,684` / `-5,382` lines · **Last 12 months:** 175 PRs merged
+**December 2026:** 47 PRs merged · `+18,170` / `-5,447` lines · **Last 12 months:** 177 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 10&nbsp;Dec&nbsp;2026 · 40 files · `+3,120` / `-189`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="2" align="center"><b>21&nbsp;Dec&nbsp;2026</b></td><td>feat(assistant): drag the Ask Dexi launcher up or down</td><td>fix(website-assistant): scrolling the chat no longer scrolls the page…; feat(website-assistant): drag the Need help launc… (+7 more commits)</td><td>🔒 Private repo</td><td><code>+1,425</code>&nbsp;<code>-62</code></td></tr>
+  <tr><td>feat(advances): month and employee filters on Salary Advances</td><td>feat(advances): month and employee filters on Salary Advances; fix(assistant): typed text visible in ERP Assistant input</td><td>🔒 Private repo</td><td><code>+61</code>&nbsp;<code>-3</code></td></tr>
   <tr><td rowspan="2" align="center"><b>18&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/43">feat: contractor/loan/party ledgers, minimum stock alerts, global fir…</a></td><td>build: rebuild dist</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+2,095</code>&nbsp;<code>-1,108</code></td></tr>
   <tr><td>feat: ledgers, minimum stock, firm scoping and safe indent numbering</td><td>Detail endpoints: contractor ledger, loan party ledger, party (vendor) ledger list</td><td>🔒 Private repo</td><td><code>+450</code>&nbsp;<code>-31</code></td></tr>
   <tr><td rowspan="4" align="center"><b>17&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/42">Add inline status in Approve Indent, material in/out summary, full-pa…</a></td><td>feat(ui): editable indent status, purchase verify full page and mater…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+236</code>&nbsp;<code>-71</code></td></tr>
   <tr><td>feat(indent): add editable stage note and movement dates for product ledger</td><td>add Indent.stage_note column with migration and PATCH /indents/:indentNumber/stage-note</td><td>🔒 Private repo</td><td><code>+35</code>&nbsp;<code>-0</code></td></tr>
   <tr><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/14">fix(catalog): use next/link for &quot;View catalogue&quot; in bulk upload banner</a></td><td>The success banner used a plain to /manufacturer/catalog. The @next/next/no-html-link-for-pages lint rule treats that as an error, so next…</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+1</code>&nbsp;<code>-1</code></td></tr>
   <tr><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/13">feat(catalog): add bulk upload workflow</a></td><td>feat(catalog): add bulk upload workflow; feat(catalog): bulk upload background worker, AI cleanup, retry and p…</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+1,536</code>&nbsp;<code>-2</code></td></tr>
-  <tr><td rowspan="4" align="center"><b>15&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/41">fix(master-data): show the real error when updating inventory/vendor fails</a></td><td>The edit dialog always showed a generic &quot;Failed to update&quot;; surface the backend message (e.g. &quot;Access denied for this firm&quot;) instead.</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+2</code>&nbsp;<code>-2</code></td></tr>
+  <tr><td rowspan="2" align="center"><b>15&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/41">fix(master-data): show the real error when updating inventory/vendor fails</a></td><td>The edit dialog always showed a generic &quot;Failed to update&quot;; surface the backend message (e.g. &quot;Access denied for this firm&quot;) instead.</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+2</code>&nbsp;<code>-2</code></td></tr>
   <tr><td>fix(inventory): allow editing items with no firm assigned</td><td>Items with firm = null are listed for every user, but update/stock-in/history ran assertCanAccessFirmId(user, null). Number(null) is 0, whi…</td><td>🔒 Private repo</td><td><code>+5</code>&nbsp;<code>-2</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/40">feat(receive): smart search everywhere, quick-access dashboard cards and reworked receive…</a></td><td>add lib/smartSearch (order independent, unit aware, typo tolerant, ranked) and use it in DataTable, searchable selects, combobox and all ma…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+994</code>&nbsp;<code>-248</code></td></tr>
-  <tr><td>feat(receive): smart search, editable received rate and purchase verification</td><td>add utils/smartSearch: word/unit/synonym aware search filter, order independent (&quot;80 mm pipe&quot; == &quot;pipe 80 mm&quot;); use it in Indent, ApprovedI…</td><td>🔒 Private repo</td><td><code>+181</code>&nbsp;<code>-60</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
