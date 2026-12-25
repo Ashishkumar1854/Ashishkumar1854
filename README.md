@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2052%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20182%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2057%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20187%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 52 PRs merged · `+24,283` / `-6,065` lines · **Last 12 months:** 182 PRs merged
+**December 2026:** 57 PRs merged · `+26,760` / `-6,241` lines · **Last 12 months:** 187 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 22&nbsp;Dec&nbsp;2026 · 88 files · `+5,907` / `-571`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="1" align="center"><b>25&nbsp;Dec&nbsp;2026</b></td><td>Search indents by PO number and vendor name (Receive Items)</td><td>The indent list search only matched indent number, product, indenter, department and firm, so typing a PO number such as &quot;551&quot; on Receive I…</td><td>🔒 Private repo</td><td><code>+5</code>&nbsp;<code>-0</code></td></tr>
+  <tr><td rowspan="4" align="center"><b>24&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/15">feat: new-stock WhatsApp broadcast for manufacturers</a></td><td>—</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+893</code>&nbsp;<code>-1</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/45">feat: PO revise fixes, receive-items grouping, status-of-po pagination, loan tracker expo…</a></td><td>fetchVendors: merge all master_data rows per vendor so PO PDF shows supplier address/GSTIN</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+271</code>&nbsp;<code>-93</code></td></tr>
+  <tr><td>feat: return firm-wise stock (stockByFirm) with each inventory item</td><td>Inventory is stored per item per firm but the list is de-duplicated by product name, so only one firm was visible. Add stockByFirm so the U…</td><td>🔒 Private repo</td><td><code>+343</code>&nbsp;<code>-43</code></td></tr>
+  <tr><td>feat: legal policy pages, searchable multi-select filters, References master redesign, pa…</td><td>Website: Legal &amp; policies tab (per-policy Edit/Save/Delete) and public /legal/[slug] pages (numbered sections, scroll-spy &quot;On this page&quot;, c…</td><td>🔒 Private repo</td><td><code>+965</code>&nbsp;<code>-39</code></td></tr>
   <tr><td rowspan="5" align="center"><b>22&nbsp;Dec&nbsp;2026</b></td><td>fix(whatsapp): Templates stat cards now refresh when the list loads</td><td>The four cards (Total / Approved / Pending / Rejected) were rendered once while the list was still empty and never updated, so they showed…</td><td>🔒 Private repo</td><td><code>+2</code>&nbsp;<code>-2</code></td></tr>
   <tr><td>fix(vercel): run campaigns cron every 30 minutes (Hobby cron jitter broke the production…</td><td>Vercel Hobby rejects a 1-minute schedule: &quot;Schedule jitter (15 minutes) exceeds the cron cadence (1 minutes)&quot;. &quot;Send now&quot; still starts imme…</td><td>🔒 Private repo</td><td><code>+5</code>&nbsp;<code>-5</code></td></tr>
   <tr><td>feat(free-service): New Free Service button opens a form with custome…</td><td>feat(free-service): eligibility rules (one per delivered job, validit…; fix(free-service): merge duplicate N/A vehicle re… (+7 more commits)</td><td>🔒 Private repo</td><td><code>+5,907</code>&nbsp;<code>-571</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/44">feat: contractor loan Excel export and auto rate, PO status columns, PO PDF link</a></td><td>Contractor Loan: Download Excel button; rate shows editable suggested PO rate</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+153</code>&nbsp;<code>-40</code></td></tr>
   <tr><td>feat: default firm on new inventory item and auto rate for contractor loan</td><td>Inventory: new item gets the firm picked in the app so it shows in the firm-filtered list</td><td>🔒 Private repo</td><td><code>+46</code>&nbsp;<code>-0</code></td></tr>
-  <tr><td rowspan="2" align="center"><b>21&nbsp;Dec&nbsp;2026</b></td><td>feat(assistant): drag the Ask Dexi launcher up or down</td><td>fix(website-assistant): scrolling the chat no longer scrolls the page…; feat(website-assistant): drag the Need help launc… (+7 more commits)</td><td>🔒 Private repo</td><td><code>+1,425</code>&nbsp;<code>-62</code></td></tr>
-  <tr><td>feat(advances): month and employee filters on Salary Advances</td><td>feat(advances): month and employee filters on Salary Advances; fix(assistant): typed text visible in ERP Assistant input</td><td>🔒 Private repo</td><td><code>+61</code>&nbsp;<code>-3</code></td></tr>
-  <tr><td rowspan="2" align="center"><b>18&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/43">feat: contractor/loan/party ledgers, minimum stock alerts, global fir…</a></td><td>build: rebuild dist</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+2,095</code>&nbsp;<code>-1,108</code></td></tr>
-  <tr><td>feat: ledgers, minimum stock, firm scoping and safe indent numbering</td><td>Detail endpoints: contractor ledger, loan party ledger, party (vendor) ledger list</td><td>🔒 Private repo</td><td><code>+450</code>&nbsp;<code>-31</code></td></tr>
-  <tr><td rowspan="1" align="center"><b>17&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/42">Add inline status in Approve Indent, material in/out summary, full-pa…</a></td><td>feat(ui): editable indent status, purchase verify full page and mater…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+236</code>&nbsp;<code>-71</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
