@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2069%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20199%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2075%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20205%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 69 PRs merged · `+28,820` / `-6,641` lines · **Last 12 months:** 199 PRs merged
+**December 2026:** 75 PRs merged · `+30,586` / `-6,975` lines · **Last 12 months:** 205 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 22&nbsp;Dec&nbsp;2026 · 88 files · `+5,907` / `-571`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
-  <tr><td rowspan="7" align="center"><b>26&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/16">feat(manufacturer-ui): guided broadcast form and success popups</a></td><td>Stock Broadcast</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+167</code>&nbsp;<code>-15</code></td></tr>
+  <tr><td rowspan="1" align="center"><b>29&nbsp;Dec&nbsp;2026</b></td><td>feat(dashboard): mark payments as received by owner, with pending tot…</td><td>fix(whatsapp): ask before handing a chat to the team; handle ad price…</td><td>🔒 Private repo</td><td><code>+266</code>&nbsp;<code>-31</code></td></tr>
+  <tr><td rowspan="5" align="center"><b>28&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/48">Firm-wise stock limits on issue screens and clearer firm selection</a></td><td>Add Stock from issue screens and tidy the stock details</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+352</code>&nbsp;<code>-55</code></td></tr>
+  <tr><td>Firm-wise stock summary, accessory firm check and firm filtering</td><td>Return the firm&#x27;s inventory row in stock-summary for manual Stock In</td><td>🔒 Private repo</td><td><code>+107</code>&nbsp;<code>-12</code></td></tr>
+  <tr><td>feat(whatsapp): new Chat Inbox UI, chat media, and WhatsAppAgent booking from Masters</td><td>Chat Inbox redesign with quick replies, contact details, notes and chat actions</td><td>🔒 Private repo</td><td><code>+802</code>&nbsp;<code>-140</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/87">fix(attendance): keep punch times unshifted in Edit Punch</a></td><td>fix(attendance): keep punch times unshifted in Edit Punch</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+4</code>&nbsp;<code>-3</code></td></tr>
+  <tr><td>fix(attendance): stop losing punches and protect HR corrections</td><td>fetch BioTime punches day by day; its paging dropped some and repeated others</td><td>🔒 Private repo</td><td><code>+235</code>&nbsp;<code>-93</code></td></tr>
+  <tr><td rowspan="4" align="center"><b>26&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/16">feat(manufacturer-ui): guided broadcast form and success popups</a></td><td>Stock Broadcast</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+167</code>&nbsp;<code>-15</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/store_frontend/pull/47">Receive Items: load every pending item of the PO in the Store In dialog</a></td><td>The dialog took its items from the current page of the pending list, so a PO with old and new indents showed only some of them.</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+82</code>&nbsp;<code>-65</code></td></tr>
   <tr><td>Fix &#x27;totalAvailable is not defined&#x27; on Store Out approval</td><td>Import the inventorySync helpers once at the top of the controller; the approval and available-stock endpoints used totalAvailable without…</td><td>🔒 Private repo</td><td><code>+1</code>&nbsp;<code>-4</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/86">feat(leave): run leave year April to March</a></td><td>Leave balances, requests and summaries now use the financial year, labelled by its starting year (2026 = Apr 2026 - Mar 2027).</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+53</code>&nbsp;<code>-26</code></td></tr>
-  <tr><td>feat(leave): run leave year April to March</td><td>Leave balances, requests and summaries now use the financial year, labelled by its starting year (2026 = Apr 2026 - Mar 2027).</td><td>🔒 Private repo</td><td><code>+28</code>&nbsp;<code>-14</code></td></tr>
-  <tr><td>perf(whatsapp): faster AI replies with typing indicator; simpler closed-window composer</td><td>Run functions in bom1, next to the Supabase database (ap-south-1)</td><td>🔒 Private repo</td><td><code>+33</code>&nbsp;<code>-21</code></td></tr>
-  <tr><td>fix(whatsapp): show sent reports in Chat Inbox, group management, smoother pages</td><td>Daily report and campaign test sends are saved in the recipient&#x27;s chat</td><td>🔒 Private repo</td><td><code>+306</code>&nbsp;<code>-51</code></td></tr>
-  <tr><td rowspan="3" align="center"><b>25&nbsp;Dec&nbsp;2026</b></td><td>feat(whatsapp): instant Chat Inbox (realtime ping, optimistic send) a…</td><td>feat(appointments): reschedule with reason, and Missed status for pas…; feat(whatsapp): AI auto-reply and knowledge base; remove Chat Inbox…</td><td>🔒 Private repo</td><td><code>+1,041</code>&nbsp;<code>-97</code></td></tr>
-  <tr><td>fix(attendance): pair early-evening check-in with next-morning check-out</td><td>feat(canteen): show employee profile on scan result; fix(overtime): don&#x27;t default blank weekly off to Sunday in OT list (+2 more commits)</td><td>🔒 Private repo</td><td><code>+188</code>&nbsp;<code>-37</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/85">feat(canteen): large employee profile on scan result, stop error scan…</a></td><td>fix(employee): show blank weekly off as &#x27;Not set&#x27; instead of Sunday d…</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+54</code>&nbsp;<code>-33</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
