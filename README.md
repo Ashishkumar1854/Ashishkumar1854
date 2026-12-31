@@ -296,12 +296,12 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2078%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20208%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%2082%20PRs%20merged%20in%20December%202026%3B%F0%9F%94%A5%20212%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**December 2026:** 78 PRs merged · `+32,209` / `-7,875` lines · **Last 12 months:** 208 PRs merged
+**December 2026:** 82 PRs merged · `+33,225` / `-8,074` lines · **Last 12 months:** 212 PRs merged
 
 ### ⭐ Top PR of December 2026
 
@@ -315,16 +315,16 @@ Merged 22&nbsp;Dec&nbsp;2026 · 88 files · `+5,907` / `-571`
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="4" align="center"><b>30&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/50">Employee loan expiry and repair updates, plus form and table UI changes</a></td><td>Employee loan: expiry date, reissue, expiry-month report, issued time, soonest-due first; serial field removed; Add Product moved below ite…</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+347</code>&nbsp;<code>-118</code></td></tr>
+  <tr><td>Employee loan expiry and reissue; repair photo, transport mode and status note</td><td>Employee loan expiry and reissue; repair photo, transport mode and st…</td><td>🔒 Private repo</td><td><code>+98</code>&nbsp;<code>-3</code></td></tr>
+  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/88">feat(emi): Skip EMI screen; show recovered loans as completed; holiday hours as OT</a></td><td>Skip months or set this month&#x27;s EMI from Edit EMI, with a month-by-month preview</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+278</code>&nbsp;<code>-52</code></td></tr>
+  <tr><td>fix(attendance): 8h regular working, keep approved-OT duties, no doub…</td><td>feat(emi): skip or change an EMI month; all national holiday work cou…</td><td>🔒 Private repo</td><td><code>+293</code>&nbsp;<code>-26</code></td></tr>
   <tr><td rowspan="4" align="center"><b>29&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/49">Keep the list in place when returning from a detail page</a></td><td>Trim indent detail and Status of PO columns; Create Indent: clear buttons, locked firm, no cool off period (+2 more commits)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,011</code>&nbsp;<code>-698</code></td></tr>
   <tr><td>Search indents by contractor name</td><td>Save Mode/Terms of Payment on a PO; Add Store In Verified drafts awaiting Purchase Verified</td><td>🔒 Private repo</td><td><code>+326</code>&nbsp;<code>-139</code></td></tr>
   <tr><td>feat(whatsapp): unanswered questions list, enquiry vs order, Facebook lead intake</td><td>WhatsApp Agent → Miscellaneous: customer questions the AI could not answer</td><td>🔒 Private repo</td><td><code>+286</code>&nbsp;<code>-63</code></td></tr>
   <tr><td>feat(dashboard): mark payments as received by owner, with pending tot…</td><td>fix(whatsapp): ask before handing a chat to the team; handle ad price…</td><td>🔒 Private repo</td><td><code>+266</code>&nbsp;<code>-31</code></td></tr>
-  <tr><td rowspan="5" align="center"><b>28&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/48">Firm-wise stock limits on issue screens and clearer firm selection</a></td><td>Add Stock from issue screens and tidy the stock details</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+352</code>&nbsp;<code>-55</code></td></tr>
+  <tr><td rowspan="2" align="center"><b>28&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/48">Firm-wise stock limits on issue screens and clearer firm selection</a></td><td>Add Stock from issue screens and tidy the stock details</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+352</code>&nbsp;<code>-55</code></td></tr>
   <tr><td>Firm-wise stock summary, accessory firm check and firm filtering</td><td>Return the firm&#x27;s inventory row in stock-summary for manual Stock In</td><td>🔒 Private repo</td><td><code>+107</code>&nbsp;<code>-12</code></td></tr>
-  <tr><td>feat(whatsapp): new Chat Inbox UI, chat media, and WhatsAppAgent booking from Masters</td><td>Chat Inbox redesign with quick replies, contact details, notes and chat actions</td><td>🔒 Private repo</td><td><code>+802</code>&nbsp;<code>-140</code></td></tr>
-  <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/87">fix(attendance): keep punch times unshifted in Edit Punch</a></td><td>fix(attendance): keep punch times unshifted in Edit Punch</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+4</code>&nbsp;<code>-3</code></td></tr>
-  <tr><td>fix(attendance): stop losing punches and protect HR corrections</td><td>fetch BioTime punches day by day; its paging dropped some and repeated others</td><td>🔒 Private repo</td><td><code>+235</code>&nbsp;<code>-93</code></td></tr>
-  <tr><td rowspan="1" align="center"><b>26&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ATjewellers01/Jewel-Factory/pull/16">feat(manufacturer-ui): guided broadcast form and success popups</a></td><td>Stock Broadcast</td><td><a href="https://github.com/ATjewellers01/Jewel-Factory">ATjewellers01/Jewel-Factory</a></td><td><code>+167</code>&nbsp;<code>-15</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
