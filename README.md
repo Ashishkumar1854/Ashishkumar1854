@@ -296,17 +296,26 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
 <!-- PR-SECTION:START -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%200%20PRs%20merged%20in%20January%202027%3B%F0%9F%94%A5%20216%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&amp;weight=700&amp;size=30&amp;pause=1200&amp;color=3FB950&amp;background=00000000&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=60&amp;lines=%F0%9F%94%80%20Merged%20Pull%20Requests%3B%F0%9F%9A%80%201%20PRs%20merged%20in%20January%202027%3B%F0%9F%94%A5%20217%20PRs%20merged%20in%20the%20last%2012%20months" alt="Merged Pull Requests" />
 </div>
 
 > Most of these pull requests are in private client repositories, so the links and code are not public. This list is updated automatically every day from the GitHub API.
 
-**January 2027:** 0 PRs merged · `+0` / `-0` lines · **Last 12 months:** 216 PRs merged
+**January 2027:** 1 PRs merged · `+495` / `-72` lines · **Last 12 months:** 217 PRs merged
+
+### ⭐ Top PR of January 2027
+
+**feat(free-service): yearly PPF services, custom free service list, lead address** — 🔒 Private repo
+
+> PPF jobs get one free service a year for the warranty years; others one
+
+Merged 02&nbsp;Jan&nbsp;2027 · 13 files · `+495` / `-72`
 
 ### 🕒 Last 10 merged PRs
 
 <table>
   <tr><th>Merged</th><th>Pull request</th><th>What it does</th><th>Repo</th><th>Changes</th></tr>
+  <tr><td rowspan="1" align="center"><b>02&nbsp;Jan&nbsp;2027</b></td><td>feat(free-service): yearly PPF services, custom free service list, lead address</td><td>PPF jobs get one free service a year for the warranty years; others one</td><td>🔒 Private repo</td><td><code>+495</code>&nbsp;<code>-72</code></td></tr>
   <tr><td rowspan="4" align="center"><b>31&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/hr_frontend/pull/89">fix(leave): show a popup when leave falls on the weekly off</a></td><td>feat(leave): date-wise leave details popup on Leave Record</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+102</code>&nbsp;<code>-1</code></td></tr>
   <tr><td>fix(leave): block leave on the employee&#x27;s weekly off</td><td>Creating, approving or re-dating a leave that covers the weekly off (default Sunday) now returns 400 with code WEEKLY_OFF. Rejecting is sti…</td><td>🔒 Private repo</td><td><code>+53</code>&nbsp;<code>-0</code></td></tr>
   <tr><td>feat(whatsapp): auto follow-ups, handover alerts and human-style replies</td><td>Follow up quiet enquiry chats on a schedule: AI writes inside the 24h window, approved templates after it</td><td>🔒 Private repo</td><td><code>+298</code>&nbsp;<code>-27</code></td></tr>
@@ -315,8 +324,7 @@ Sole full-stack engineer across 4 production systems spanning B2B SaaS, multi-te
   <tr><td>Employee loan expiry and reissue; repair photo, transport mode and status note</td><td>Employee loan expiry and reissue; repair photo, transport mode and st…</td><td>🔒 Private repo</td><td><code>+98</code>&nbsp;<code>-3</code></td></tr>
   <tr><td><a href="https://github.com/ssg-mis/hr_frontend/pull/88">feat(emi): Skip EMI screen; show recovered loans as completed; holiday hours as OT</a></td><td>Skip months or set this month&#x27;s EMI from Edit EMI, with a month-by-month preview</td><td><a href="https://github.com/ssg-mis/hr_frontend">ssg-mis/hr_frontend</a></td><td><code>+278</code>&nbsp;<code>-52</code></td></tr>
   <tr><td>fix(attendance): 8h regular working, keep approved-OT duties, no doub…</td><td>feat(emi): skip or change an EMI month; all national holiday work cou…</td><td>🔒 Private repo</td><td><code>+293</code>&nbsp;<code>-26</code></td></tr>
-  <tr><td rowspan="2" align="center"><b>29&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/49">Keep the list in place when returning from a detail page</a></td><td>Trim indent detail and Status of PO columns; Create Indent: clear buttons, locked firm, no cool off period (+2 more commits)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,011</code>&nbsp;<code>-698</code></td></tr>
-  <tr><td>Search indents by contractor name</td><td>Save Mode/Terms of Payment on a PO; Add Store In Verified drafts awaiting Purchase Verified</td><td>🔒 Private repo</td><td><code>+326</code>&nbsp;<code>-139</code></td></tr>
+  <tr><td rowspan="1" align="center"><b>29&nbsp;Dec&nbsp;2026</b></td><td><a href="https://github.com/ssg-mis/store_frontend/pull/49">Keep the list in place when returning from a detail page</a></td><td>Trim indent detail and Status of PO columns; Create Indent: clear buttons, locked firm, no cool off period (+2 more commits)</td><td><a href="https://github.com/ssg-mis/store_frontend">ssg-mis/store_frontend</a></td><td><code>+1,011</code>&nbsp;<code>-698</code></td></tr>
 </table>
 
 <!-- PR-SECTION:END -->
